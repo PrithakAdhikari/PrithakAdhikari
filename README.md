@@ -8,7 +8,6 @@ Production experience with event-driven architecture, high-throughput data pipel
 
 - Currently building EV-charging backend infrastructure at **Tecell** — protocol pipelines, event-driven systems on AWS (Lambda, SQS, DynamoDB, EventBridge)
 - Finishing my B.Sc. in Computer Science & IT at Tribhuvan University (2027)
-- Learning German (B1) — preparing for a Master's in Distributed Systems in Germany
 - Ask me about distributed systems, event-driven architecture, or EV charging protocols
 - Open to remote backend opportunities
 - Reach me: prithakad61@gmail.com · [LinkedIn](https://www.linkedin.com/in/prithak-adhikari-55999624a/)
