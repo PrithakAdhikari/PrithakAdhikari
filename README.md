@@ -11,6 +11,7 @@ Production experience with event-driven architecture, high-throughput data pipel
 - Ask me about distributed systems, event-driven architecture, or EV charging protocols
 - Open to remote backend opportunities
 - Reach me: prithakad61@gmail.com · [LinkedIn](https://www.linkedin.com/in/prithak-adhikari-55999624a/)
+- Check out: [CommitLab](https://commit-lab.dev)
 - Learn more about me: [Portfolio](https://prithakadhikari.com.np)
 
 ### Languages & Tools
